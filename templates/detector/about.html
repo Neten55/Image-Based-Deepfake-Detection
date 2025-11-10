@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h2 class="text-center mb-0">About the Project</h2>
+            </div>
+            <div class="card-body">
+                <h4>Deepfake Detection System</h4>
+                <p>This project uses a state-of-the-art Vision Transformer (ViT) model to detect deepfake images with high accuracy. Our system is designed to help identify manipulated images by providing clear predictions with confidence scores.</p>
+
+                <h4 class="mt-4">Technology Stack</h4>
+                <ul>
+                    <li><strong>Model Architecture:</strong> Vision Transformer (ViT)</li>
+                    <li><strong>Backend Framework:</strong> Django</li>
+                    <li><strong>Deep Learning Framework:</strong> PyTorch</li>
+                    <li><strong>Interface:</strong> Web-based UI with Bootstrap</li>
+                </ul>
+
+                <h4 class="mt-4">Features</h4>
+                <ul>
+                    <li>High-accuracy deepfake detection</li>
+                    <li>90% confidence threshold for reliable predictions</li>
+                    <li>User-friendly interface</li>
+                    <li>Real-time image analysis</li>
+                    <li>Detailed confidence scoring</li>
+                </ul>
+
+                <h4 class="mt-4">How It Works</h4>
+                <ol>
+                    <li>Upload an image through the web interface</li>
+                    <li>The image is processed by our ViT model</li>
+                    <li>The system analyzes the image for signs of manipulation</li>
+                    <li>Results are displayed with a confidence score</li>
+                    <li>Only predictions with ≥90% confidence are shown as definitive</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

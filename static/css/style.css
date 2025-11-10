@@ -1,0 +1,295 @@
+/* Theme colors */
+:root {
+    --primary-900: #0a1930;    /* deepest blue */
+    --primary-800: #0d2347;    /* darker blue */
+    --primary-700: #102c5e;    /* dark blue */
+    --primary-600: #1a4188;    /* medium blue */
+    --primary-500: #2457b2;    /* main blue */
+    --primary-400: #3373dc;    /* bright blue */
+    --accent-500: #00d1b2;     /* teal accent */
+    --accent-600: #00b89c;     /* darker teal */
+    --danger-500: #ff3860;     /* red for deepfake */
+    --success-500: #23d160;    /* green for real */
+    --surface-900: rgba(10,25,48,0.95); /* dark surface */
+    --surface-100: rgba(255,255,255,0.98); /* light surface */
+    --card-surface: rgba(255,255,255,0.97); /* card background */
+}
+
+/* Global styles */
+body {
+    background-image: url('../images/background.jpg?v=2');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: var(--primary-900);
+}
+
+/* Navigation styles */
+.navbar {
+    background: linear-gradient(90deg, var(--primary-900), var(--primary-700));
+    padding: 0.75rem 0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-brand {
+    transition: opacity 0.3s ease;
+}
+
+.navbar-brand:hover {
+    opacity: 0.95;
+}
+
+.brand-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.4px;
+    margin-bottom: 2px;
+}
+
+.brand-sub {
+    font-size: 0.70rem;
+    color: rgba(255,255,255,0.85);
+    line-height: 1;
+}
+
+/* Navigation buttons */
+.navbar .btn-outline-light {
+    color: #fff;
+    border-color: rgba(255,255,255,0.15);
+    background: transparent;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.navbar .btn-outline-light:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.25);
+    transform: translateY(-1px);
+}
+
+/* Main content */
+main {
+    flex: 1;
+    padding: 2rem 0;
+}
+
+/* Card styling */
+.card {
+    background: var(--surface-100);
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(45deg, var(--primary-800), var(--primary-600));
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding: 1.5rem;
+}
+
+.card-header h2 {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+    font-size: 1.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+/* Form styling */
+.form-label {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--primary-700);
+    margin-bottom: 0.75rem;
+}
+
+.form-control {
+    border: 2px solid rgba(0,0,0,0.08);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+    background: rgba(255,255,255,0.9);
+}
+
+.form-control:focus {
+    border-color: var(--accent-500);
+    box-shadow: 0 0 0 3px rgba(0,209,178,0.15);
+}
+
+/* Button styling */
+.btn-primary {
+    background: var(--accent-500);
+    border-color: var(--accent-500);
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 14px rgba(0,209,178,0.25);
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: var(--accent-600);
+    border-color: var(--accent-600);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,209,178,0.35);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* Image preview */
+#imagePreview {
+    background: var(--surface-900);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+#imagePreview img {
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    border: 2px solid rgba(255,255,255,0.1);
+    max-height: 300px;
+    width: auto;
+}
+
+/* Result box styling */
+.result-box {
+    background: var(--surface-900);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-top: 1.5rem;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.result-box h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.result-box p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: rgba(255,255,255,0.9);
+}
+
+.result-box.bg-success {
+    background: linear-gradient(135deg, var(--success-500), #1a9d48);
+}
+
+.result-box.bg-danger {
+    background: linear-gradient(135deg, var(--danger-500), #cc2b4d);
+}
+
+/* Progress bar */
+.progress {
+    height: 12px;
+    background-color: rgba(255,255,255,0.15);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 1rem;
+}
+
+.progress-bar {
+    transition: width 0.6s ease;
+    background-image: linear-gradient(45deg, 
+        rgba(255,255,255,0.15) 25%, 
+        transparent 25%, 
+        transparent 50%, 
+        rgba(255,255,255,0.15) 50%, 
+        rgba(255,255,255,0.15) 75%, 
+        transparent 75%, 
+        transparent);
+    background-size: 1rem 1rem;
+    animation: progress-bar-stripes 1s linear infinite;
+}
+
+/* Dynamic progress bar widths */
+.w-0 { width: 0%; }
+.w-10 { width: 10%; }
+.w-20 { width: 20%; }
+.w-30 { width: 30%; }
+.w-40 { width: 40%; }
+.w-50 { width: 50%; }
+.w-60 { width: 60%; }
+.w-70 { width: 70%; }
+.w-80 { width: 80%; }
+.w-90 { width: 90%; }
+.w-100 { width: 100%; }
+
+/* Loading spinner */
+#loadingSpinner {
+    margin: 2rem 0;
+}
+
+.spinner-border {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-width: 0.25rem;
+    color: var(--accent-500);
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(180deg, var(--primary-900), var(--primary-800));
+    color: rgba(255,255,255,0.85);
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Animations */
+@keyframes progress-bar-stripes {
+    0% { background-position: 1rem 0; }
+    100% { background-position: 0 0; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .brand-title { 
+        font-size: 1rem; 
+    }
+    .navbar .btn-sm { 
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+    }
+    .card-header h2 { 
+        font-size: 1.25rem; 
+    }
+    .btn-primary { 
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    .card-body {
+        padding: 1.5rem;
+    }
+    #imagePreview {
+        padding: 1rem;
+    }
+    .result-box {
+        padding: 1.25rem;
+    }
+}
